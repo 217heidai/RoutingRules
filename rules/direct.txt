@@ -2025,8 +2025,6 @@ domain:123haiwai.com
 domain:123hala.com
 domain:123hao.com
 domain:123huaiyun.com
-domain:123juzi.com
-domain:123juzi.net
 domain:123kanfang.com
 domain:123langlang.com
 domain:123lm.com
@@ -9115,6 +9113,7 @@ domain:95shubao.info
 domain:95xiu.com
 domain:95ye.com
 domain:95yijing.com
+domain:95ykf.com
 domain:960123.com
 domain:960638.com
 domain:96090090.com
@@ -20378,6 +20377,7 @@ domain:chatnos.com
 domain:chatopera.com
 domain:chatppt.com
 domain:chatqp.net
+domain:chatterflycdn.com
 domain:chatvgx.com
 domain:chatyygpt.com
 domain:chawo.com
@@ -21403,6 +21403,7 @@ domain:chinahorse.org
 domain:chinahosesupply.com
 domain:chinahotelgz.com
 domain:chinahpa.org
+domain:chinahpsy.com
 domain:chinahqjjw.com
 domain:chinahr.com
 domain:chinahrt.com
@@ -64137,6 +64138,7 @@ domain:meiyue.com
 domain:meiyujt.net
 domain:meiyuko.com
 domain:meiyuwang.com
+domain:meizgd.com
 domain:meizhan.com
 domain:meizhandian.com
 domain:meizhanggui.cc
@@ -73603,7 +73605,9 @@ domain:qifeizn.com
 domain:qifeng-safety.com
 domain:qifeng.com
 domain:qifenxiao.com
+domain:qifu.com
 domain:qifu.me
+domain:qifu.tech
 domain:qifuip.com
 domain:qigonggate.com
 domain:qigongworld.net
@@ -83733,6 +83737,7 @@ domain:stylechina.com
 domain:styles-sys.com
 domain:stzc.com
 domain:stztz.com
+domain:stzy.com
 domain:stzzx.com
 domain:su-jiao.com
 domain:su-long.com
@@ -91566,6 +91571,7 @@ domain:victorybio.com
 domain:viczz.com
 domain:vid12060hl.com
 domain:viday.org
+domain:vidda.tv
 domain:videaba.com
 domain:videasoft.com
 domain:video-study.com
