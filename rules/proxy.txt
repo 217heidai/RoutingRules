@@ -17565,6 +17565,7 @@ domain:op7979.com
 domain:opac-project.eu
 domain:openai.com
 domain:openai.org
+domain:openaimerge.com
 domain:openamt.com
 domain:openapiplatform.com
 domain:openapiservice.com
@@ -19223,6 +19224,7 @@ domain:qcmod.xyz
 domain:qcomgeo2.com
 domain:qctconnect.com
 domain:qdiehzz7.me
+domain:qgcmz.com
 domain:qgirl.com.tw
 domain:qi-gong.me
 domain:qianbai.tw
@@ -20290,6 +20292,7 @@ domain:seaofsolitude.com
 domain:seaporn.org
 domain:search.com
 domain:search.xxx
+domain:searchgpt.com
 domain:searchlightpictures.com
 domain:searx.me
 domain:seasidestory.tokyo
@@ -24436,6 +24439,7 @@ domain:waa.tw
 domain:waccas.com
 domain:wadax.ne.jp
 domain:waffle1999.com
+domain:waifulabs.com
 domain:waildberies.ru
 domain:wainao.me
 domain:waisongcha.com
@@ -25391,6 +25395,7 @@ domain:xn--r8jwklh769hk43amcfoyl3z3a.com
 domain:xn--ruq8a011kt6y.xn--hxt814e
 domain:xn--sgt856gbjl.cc
 domain:xn--sjqr38j.com
+domain:xn--tiq30f9x7a5ym3tz.com
 domain:xn--tkry91n.com
 domain:xn--u2u927b.com
 domain:xn--ubt498knmf.com
