@@ -610,7 +610,6 @@ domain:01.xn--fjq720a
 domain:01.xn--unup4y
 domain:01.xn--vhquv
 domain:010.cc
-domain:010.xn--5tzm5g
 domain:010123456.com
 domain:010155.net
 domain:0101cdn.com
@@ -685,7 +684,6 @@ domain:01zenith.net
 domain:01zhuanche.com
 domain:020.com
 domain:020.net
-domain:020.xn--5tzm5g
 domain:0200.xin
 domain:02000.xin
 domain:02017.com
@@ -704,7 +702,6 @@ domain:020zp.net
 domain:020ztc.com
 domain:021.com
 domain:021.net
-domain:021.xn--5tzm5g
 domain:0214.com
 domain:02156506666.net
 domain:02163.com
@@ -770,7 +767,6 @@ domain:024huada.com
 domain:024jsq.com
 domain:024zxw.com
 domain:025.com
-domain:025.xn--5tzm5g
 domain:025002.com
 domain:02516.com
 domain:025ct.com
@@ -55242,6 +55238,7 @@ domain:jszs-group.com
 domain:jszs.com
 domain:jszsgroup.cc
 domain:jszwpx.com
+domain:jszxpm.com
 domain:jszxsw.com
 domain:jszygp.com
 domain:jszygs.com
@@ -66743,6 +66740,7 @@ domain:nagagame.net
 domain:nagain.com
 domain:nagcloudcs.com
 domain:nagezan.net
+domain:nagi.fun
 domain:nahuayuan.com
 domain:nahuiyi.com
 domain:nahuo8.com
@@ -78449,6 +78447,7 @@ domain:sdtkgl.com
 domain:sdtlpm.com
 domain:sdtlyyjt.com
 domain:sdtryyjt.com
+domain:sdtsdt.net
 domain:sdtwxx.com
 domain:sdtxmq.com
 domain:sdtylq.net
@@ -81680,6 +81679,7 @@ domain:sinvta.com
 domain:sinyuan.com
 domain:sinzk.com
 domain:siobp.com
+domain:sioeye.com
 domain:siomxity.com
 domain:siomxity.net
 domain:sipai.com
@@ -97004,6 +97004,7 @@ domain:xh.com
 domain:xh0523.com
 domain:xh1958.com
 domain:xh39.com
+domain:xhair.pro
 domain:xhaiwai.com
 domain:xhante.com
 domain:xhay1122.com
@@ -110152,6 +110153,7 @@ domain:zzkehui.com
 domain:zzkjgy.com
 domain:zzkk.cc
 domain:zzksjx.com
+domain:zzlcjj.xyz
 domain:zzlgxy.net
 domain:zzlinggong.com
 domain:zzliot.com
