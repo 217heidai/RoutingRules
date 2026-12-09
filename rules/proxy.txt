@@ -17,11 +17,6 @@ full:dl.begellhouse.com
 full:bbs.boingboing.net
 full:licdn.cn.cdn20.com
 full:public-us-pingsx.api.clonoth.com
-full:ntp-c.colorado.edu
-full:ut1-time.colorado.edu
-full:utcnist.colorado.edu
-full:utcnist2.colorado.edu
-full:utcnist3.colorado.edu
 full:cdn-spotify-experiments.conductrics.com
 full:hpstore.corpmerchandise.com
 full:http-intake.logs.us5.datadoghq.com
@@ -35,6 +30,7 @@ full:straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 full:deutschewelle.h-cdn.com
 full:supercell.helpshift.com
 full:rsshub.henry.wang
+full:time.hko.hk
 full:rink.hockeyapp.net
 full:a4e8s8k3.map2.ssl.hwcdn.net
 full:f3b7q2p3.ssl.hwcdn.net
@@ -53,6 +49,8 @@ full:elib.maruzen.co.jp
 full:courses.myecnu.org
 full:blizzard.nefficient.co.kr
 full:datarouter.apps.netherrealm.com
+full:time.nrc.ca
+full:time.chu.nrc.ca
 full:ntp0.ntp-servers.net
 full:ntp1.ntp-servers.net
 full:ntp2.ntp-servers.net
@@ -75,6 +73,7 @@ full:ubisoft.siteintercept.qualtrics.com
 full:rsshub.rss.tips
 full:rsshub.rssforever.com
 full:hub.slarker.me
+full:time.smg.gov.mo
 full:widgets.stripst.com
 full:cbsplaylistserver.aws.syncbak.com
 full:cbsservice.aws.syncbak.com
@@ -85,6 +84,8 @@ full:ntp1.time.nl
 full:ntp2.time.nl
 full:ntppool1.time.nl
 full:ntppool2.time.nl
+full:ntp.ufe.cz
+full:time.ufe.cz
 full:rsshub.umzzz.com
 full:wrds-www.wharton.upenn.edu
 full:crl.versign.net
@@ -17084,7 +17085,6 @@ domain:npr.org
 domain:npsboost.com
 domain:nptsibinbank.com
 domain:nradio.me
-domain:time.nrc.ca
 domain:nrdh99.buzz
 domain:nrk.no
 domain:nrooms-dh.sbs
@@ -19348,6 +19348,8 @@ domain:qwant.com
 domain:qwant.de
 domain:qwant.fr
 domain:qwant.it
+domain:qwen.ai
+domain:qwenlm.ai
 domain:yuming.qxbbs.org
 domain:qysg.cc
 domain:qysg7.buzz
@@ -21581,6 +21583,7 @@ domain:stc-server.com
 domain:stc.com.sa
 domain:stcroixmosquito.com
 domain:stcroixmosquitoproject.com
+domain:stdtime.gov.hk
 domain:stealthex.io
 domain:steam-api.com
 domain:steam-chat.com
@@ -23235,7 +23238,6 @@ domain:udomain.hk
 domain:udtrucksmeena.com
 domain:udxfpp.com
 domain:ueberamazon.de
-domain:ntp.ufe.cz
 domain:uflash.tv
 domain:uforadio.com.tw
 domain:uguide.ru
