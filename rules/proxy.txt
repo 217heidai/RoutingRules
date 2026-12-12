@@ -19350,6 +19350,7 @@ domain:qwant.de
 domain:qwant.fr
 domain:qwant.it
 domain:qwen.ai
+domain:qwen.com
 domain:qwenlm.ai
 domain:yuming.qxbbs.org
 domain:qysg.cc
