@@ -14798,6 +14798,7 @@ domain:bingfan.com
 domain:bingganqy.com
 domain:binggo.com
 domain:binghelengmei.com
+domain:bingimg.xyz
 domain:cncc.bingj.com
 domain:bingjo.com
 domain:binglai.net
@@ -26726,6 +26727,7 @@ domain:deau-cable.com
 domain:debaochina.com
 domain:deben.me
 domain:debian-cdn.org
+domain:debug.group
 domain:debug.moe
 domain:debugdump.com
 domain:debugo.com
@@ -44813,6 +44815,7 @@ domain:houqigo.com
 domain:houqinbao.com
 domain:houqun.net
 domain:houquner.com
+domain:hourenlx.com
 domain:hourui-arch.net
 domain:house086.com
 domain:house178.com
@@ -72109,6 +72112,7 @@ domain:qijianzs.com
 domain:qijiapay.com
 domain:qijiayoudao.net
 domain:qijilvxing.com
+domain:qijing.net
 domain:qijishow.com
 domain:qijishu.com
 domain:qijiyun.vip
@@ -95149,6 +95153,7 @@ domain:xcxvs.com
 domain:xcxwo.com
 domain:xcxymw.com
 domain:xcxzww.com
+domain:xcyaigc.com
 domain:xcyg.net
 domain:xcz.im
 domain:xczhmzb.com
