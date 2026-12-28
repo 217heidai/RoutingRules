@@ -5,7 +5,6 @@ full:iosapps.itunes.g.aaplimg.com
 full:osxapps.itunes.g.aaplimg.com
 full:swallow-apple-com.v.aaplimg.com
 full:swcdn.g.aaplimg.com
-full:apilog-web.acfun.cn
 full:adcdownload.apple.com.akadns.net
 full:bag-cdn.itunes-apple.com.akadns.net
 full:cds.apple.com.akadns.net
@@ -151,7 +150,6 @@ full:store.storeimages.cdn-apple.com
 full:updates.cdn-apple.com
 full:updates-http.cdn-apple.com
 full:store.apple.com.edgekey.net
-full:time.izatcloud.net
 full:dl.delivery.mp.microsoft.com
 full:tlu.dl.delivery.mp.microsoft.com
 full:a1.mzstatic.com
@@ -172,8 +170,6 @@ full:is5.mzstatic.com
 full:is5-ssl.mzstatic.com
 full:s.mzstatic.com
 full:st.dl.pinyuncloud.com
-full:izattime.qcomgeo2.com
-full:xtratime.qcomgeo2.com
 full:end.shallow.ink
 full:end-api.shallow.ink
 full:steampipe.steamcontent.tnkjmec.com
@@ -182,7 +178,6 @@ full:csgo.wmsj.cn
 full:dota2.wmsj.cn
 full:assets1.xboxlive.cn
 full:assets2.xboxlive.cn
-full:time.xtracloud.net
 domain:0.xn--czrs0t
 domain:0.xn--unup4y
 domain:0.zone
@@ -9223,6 +9218,7 @@ domain:adqiyu.com
 domain:adqtt.net
 domain:adquan.com
 domain:adrkwai.com
+domain:ads
 domain:ads66.com
 domain:ads8.com
 domain:adsalecdn.com
@@ -10421,6 +10417,7 @@ domain:aliapp-inc.com
 domain:aliapp.com
 domain:aliapp.org
 domain:aliappcdn.com
+domain:alibaba
 domain:alibaba-inc.com
 domain:alibaba.com
 domain:alibaba.net
@@ -10511,6 +10508,7 @@ domain:aliog.com
 domain:alionexpo.com
 domain:alipan.com
 domain:alipansou.com
+domain:alipay
 domain:alipay-corp.com
 domain:alipay-eco.com
 domain:alipay-inc.com
@@ -11156,6 +11154,7 @@ domain:anqingonline.com
 domain:anqingzhiyun.com
 domain:anqn.com
 domain:anqu.com
+domain:anquan
 domain:anquan.info
 domain:anquan.org
 domain:anquanbao.com
@@ -12824,6 +12823,7 @@ domain:baidevalve.com
 domain:baideye.com
 domain:baidiapp.com
 domain:baidinet.com
+domain:baidu
 domain:baidu-bank.com
 domain:baidu-cdn.com
 domain:baidu-cdn.net
@@ -18820,10 +18820,8 @@ domain:ceydz.com
 domain:ceyice.net
 domain:ceyige.com
 domain:cezhu.net
-domain:cf-china.info
 domain:cf-ns.com
 domain:cf-ns.net
-domain:cf-ns.site
 domain:cf-ns.tech
 domain:cf115.com
 domain:cf69.com
@@ -18894,8 +18892,6 @@ domain:cfsuper.com
 domain:cftcredit.com
 domain:cftea.com
 domain:cftecgroup.com
-domain:cftest7.com
-domain:cftest8.com
 domain:cftsupport.com
 domain:cftzqinzhou.com
 domain:cfucn.com
@@ -21480,6 +21476,7 @@ domain:citegalleries.com
 domain:citexpo.org
 domain:citgc.com
 domain:citiais.com
+domain:citic
 domain:citic-wealth.com
 domain:citic.com
 domain:citicbank.citic
@@ -21869,14 +21866,10 @@ domain:cloudencent.com
 domain:cloudflare-cn.com
 domain:cloudflare.fun
 domain:lenovo.com.cdn.cloudflare.net
-domain:cloudflareanycast.net
 domain:cloudflarecn.net
-domain:cloudflareglobal.net
 domain:cloudflareinsights-cn.com
 domain:cloudflareip.com
-domain:cloudflareperf.com
 domain:cloudflareprod.com
-domain:cloudflarestaging.com
 domain:cloudflarestoragegw.com
 domain:cloudflvare.com
 domain:cloudfoshan.com
@@ -30675,7 +30668,6 @@ domain:elvxing.net
 domain:elxk.com
 domain:elysia.beauty
 domain:em86.net
-domain:email
 domain:email.fund
 domain:emailflame.com
 domain:emailuo.com
@@ -47633,6 +47625,7 @@ domain:icarstory.com
 domain:icasiso.com
 domain:icastlewar.com
 domain:icax.org
+domain:icbc
 domain:icbc-at.com
 domain:icbc-axa.com
 domain:icbc-cz.com
@@ -67596,7 +67589,6 @@ domain:ntlcjd.com
 domain:ntlnrtx.com
 domain:ntmlxm.com
 domain:ntmyexp.com
-domain:cn.pool.ntp.org
 domain:ntp123.com
 domain:ntpcb.com
 domain:ntpcn.com
@@ -69716,8 +69708,6 @@ domain:pgive.com
 domain:pgjcqm.com
 domain:pgjxo.com
 domain:pgl-world.com
-domain:pglstatp-sdk-toutiao.com
-domain:pglstatp-snssdk-toutiao.com
 domain:pglstatp-toutiao-b.com
 domain:pglstatp-toutiao.com
 domain:pgmcatalyst.com
@@ -78871,6 +78861,7 @@ domain:shouhuigroup.com
 domain:shouhuisoft.com
 domain:shouhuojiyun.com
 domain:shouhuola.com
+domain:shouji
 domain:shouji.com
 domain:shouji.racing
 domain:shouji10086.com
@@ -79758,6 +79749,7 @@ domain:simu800.com
 domain:simuwang.com
 domain:simwe.com
 domain:sin0sites.com
+domain:sina
 domain:sina-cf.com
 domain:sina.com
 domain:sina.lt
@@ -80914,6 +80906,7 @@ domain:sohochina.com
 domain:sohodd.com
 domain:sohonow.com
 domain:sohotask.com
+domain:sohu
 domain:sohu-inc.com
 domain:sohu.com
 domain:sohu.net
@@ -84357,6 +84350,7 @@ domain:taoa.com
 domain:taoad.com
 domain:taoart.com
 domain:taoban.com
+domain:taobao
 domain:taobao-img.com
 domain:taobao.com
 domain:taobao.global
@@ -86521,6 +86515,7 @@ domain:tm1949.com
 domain:tm401k.com
 domain:tm51.com
 domain:tmaill.com
+domain:tmall
 domain:tmall.com
 domain:tmall.hk
 domain:tmall.ru
@@ -88823,6 +88818,7 @@ domain:unicloud.com
 domain:unicloudgov.com
 domain:unicloudsrv.com
 domain:unicmicro.com
+domain:unicom
 domain:unicom-cz.com
 domain:unicomgd.com
 domain:unicomjnwy.com
@@ -91506,6 +91502,7 @@ domain:weibanan.com
 domain:weibang.vip
 domain:weibangong.com
 domain:weibanzhushou.com
+domain:weibo
 domain:weibo.com
 domain:weibo.tv
 domain:weibocdn.com
@@ -97382,6 +97379,7 @@ domain:xn--1d3a16a.com
 domain:xn--1lq90iba455sxghy10a.xn--3ds443g
 domain:xn--1lq90iizjqm7afdaz44c.xn--3ds443g
 domain:xn--1lqq7i4w0acli.com
+domain:xn--1qqw23a
 domain:xn--2cyr99a.com
 domain:xn--2quu5hi8e69p.com
 domain:xn--2ssx2cb4cywb60vkockt5d081a5lm.xn--3ds443g
@@ -97390,8 +97388,10 @@ domain:xn--2vxsp6vi4j.com
 domain:xn--3bs70igqdr64f.com
 domain:xn--3bs781ecijtrt.com
 domain:xn--3bsp13hurlcwb.com
+domain:xn--3bst00m
 domain:xn--3bsx54la62v.com
 domain:xn--3bsz0pskmp89skv3a0zd724b1py.net
+domain:xn--3ds443g
 domain:xn--48s50dpwnbh95ah07i.com
 domain:xn--49s82db1ewy7adrq1ik.xn--3ds443g
 domain:xn--4gq0d69oba129b9wd94ey8bs83ji3c3q7hoka.org
@@ -97402,18 +97402,22 @@ domain:xn--4xup5j.com
 domain:xn--54q249denfzw9a.net
 domain:xn--54q40czz0g7xp.com
 domain:xn--54qu66awkkshgsf475q.com
+domain:xn--55qw42g
 domain:xn--55qw7biqf7g3d004h8yuw1ctrt04sep1cjfb.com
 domain:xn--55qx2ag79c1iq.com
 domain:xn--55qx5d
 domain:xn--55qzsxj5y4ozkz93dswptmau4jc88dg75ctid8raf29c.com
 domain:xn--5kv317c.com
 domain:xn--5ssy8eju9d.xn--czr694b
+domain:xn--5tzm5g
 domain:xn--65qy41j.com
 domain:xn--6fr40zm5ai2go3cnse89dtttbrb.com
+domain:xn--6frz82g
 domain:xn--6kr66fp2ep1ac5edz2hy7s2wq.com
 domain:xn--6krw3qs7jl59b.com
 domain:xn--6oq83hzb922dnorwsomx9dzkb.com
 domain:xn--6oru97cy2o.xn--czr694b
+domain:xn--6qq986b3xl
 domain:xn--6qqp94buie2ss.com
 domain:xn--6rtq6phwfhva.com
 domain:xn--6rtr6sp1eo1i.xn--3ds443g
@@ -97427,13 +97431,16 @@ domain:xn--88-9s0f59z.com
 domain:xn--8ou124e6ek.net
 domain:xn--8owq8u.com
 domain:xn--8stx8olrwkucjq3b.com
+domain:xn--8y0a063a
 domain:xn--91-y60d638c.xyz
 domain:xn--95572-w91h07x.xn--3ds443g
+domain:xn--9et52u
 domain:xn--9iq388crdwc.xn--czr694b
 domain:xn--9iqr63a1idgz6e.xn--3ds443g
 domain:xn--9iqs25bkvi.xn--czr694b
 domain:xn--9kr72kqwe.com
 domain:xn--9krr90n.xn--55qx5d
+domain:xn--9krt00a
 domain:xn--9myo55bi8l.com
 domain:xn--9pr56vfna007k.com
 domain:xn--9pry86bq5ex68c.org
@@ -97453,6 +97460,9 @@ domain:xn--cjztj18l.com
 domain:xn--cnqr5ysyl.xn--czr694b
 domain:xn--cpqr0dg9g4t0fodaq5c.com
 domain:xn--cssw8z54rj2ds2q.com
+domain:xn--czr694b
+domain:xn--czrs0t
+domain:xn--czru2d
 domain:xn--czru2dx3eszw3lat53b.com
 domain:xn--dev407h.com
 domain:xn--djr58xb1mzxk3mtrhfc8g.com
@@ -97473,7 +97483,9 @@ domain:xn--fhq79jyym9nh74hfm8a.com
 domain:xn--fhqpn19bl91acha222foe2d.xn--3ds443g
 domain:xn--fiq03fftg7m2c.com
 domain:xn--fiq06jqoz14s.com
+domain:xn--fiq228c5hs
 domain:xn--fiq60luzcp97a7oxivr99k.org
+domain:xn--fiq64b
 domain:xn--fiq6q20pz51d.com
 domain:xn--fiq73f39fwr0b4wk.net
 domain:xn--fiq7v55hnsepqz.net
@@ -97488,7 +97500,10 @@ domain:xn--fiqw6ovnbbz6a4rqiws.xn--kput3i
 domain:xn--fiqw8jl3h7xc25m753d.link
 domain:xn--fiqwly1fizbw4irky1yrlg.xn--3ds443g
 domain:xn--fiqx7ci2whnj.com
+domain:xn--fiqz9s
 domain:xn--fjq5py34j65v.com
+domain:xn--fjq720a
+domain:xn--g2xx48c
 domain:xn--glr604k.com
 domain:xn--gmq64zxnt8llcrb.xn--6qq986b3xl
 domain:xn--gmq65d2wksq4b0bt.xn--czr694b
@@ -97498,11 +97513,13 @@ domain:xn--h6qyr29eh1buxk3e37mxzkp28b2b8c.xn--3ds443g
 domain:xn--hst408k.com
 domain:xn--husx9zj2eepau0se83d.com
 domain:xn--hutn94av9amzg.net
+domain:xn--hxt814e
 domain:xn--i6q33br88fkud.com
 domain:xn--id-ov2cb7n32b01yl6auun2bpzk4p2dgip.com
 domain:xn--igry70bi8kqt9a.org
 domain:xn--igt225itqf.com
 domain:xn--iiqs04a411ac1w.xn--czr694b
+domain:xn--imr513n
 domain:xn--io0a7i
 domain:xn--it-if7c19g5s4bps5c.com
 domain:xn--jh1a128b.com
@@ -97511,6 +97528,7 @@ domain:xn--jxqz98c.com
 domain:xn--jxuv1s.net
 domain:xn--kcr304agl5b.xn--czr694b
 domain:xn--kivq8be3whsi.com
+domain:xn--kput3i
 domain:xn--l9qya49g86gm9ghpbzy1dwl0fppo.com
 domain:xn--lt0at3k.com
 domain:xn--mct72chgrm.net
@@ -97527,8 +97545,10 @@ domain:xn--nsr30b.cc
 domain:xn--ntso8dsz1borbzvfm5h.com
 domain:xn--ntsp37j.net
 domain:xn--nyqx2gbsm8u0b.com
+domain:xn--nyqy26a
 domain:xn--obym4a85u8ob.xn--ses554g
 domain:xn--omrvgz6er31au6f.com
+domain:xn--otu796d
 domain:xn--p3tw43cwvb.com
 domain:xn--p5t28ylet56a.com
 domain:xn--pss89e6xl72g.com
@@ -97539,6 +97559,7 @@ domain:xn--qzwx3ij21azka.com
 domain:xn--r8s65df7admf92a.com
 domain:xn--rhqr3ykwbm05aegjqxb.com
 domain:xn--rhqt5j7qj6mj.com
+domain:xn--rhqv96g
 domain:xn--rht439a44bdyk.com
 domain:xn--riqi041otpd.com
 domain:xn--rnq977a.xn--czr694b
@@ -97551,6 +97572,7 @@ domain:xn--ruqz9zcojm5sf19a.com
 domain:xn--s1ru0x93t.xn--3ds443g
 domain:xn--s4t325g.com
 domain:xn--sdc-l44eu9i.xn--czr694b
+domain:xn--ses554g
 domain:xn--sgt856gbjl.cc
 domain:xn--sosw2ge0bs10aoq0a.com
 domain:xn--sss604efuw.cc
@@ -97561,6 +97583,7 @@ domain:xn--tkr55q2oa097dyxe209c.com
 domain:xn--tlq092au7hsi3a.com
 domain:xn--tqq89g2tjj5x8xs.com
 domain:xn--uis47lp2cp2g.xn--3bst00m
+domain:xn--unup4y
 domain:xn--vcsu51b3zccpm.com
 domain:xn--vhq3m33sbqhpsmtnuxfq.com
 domain:xn--vhq3mr8b802a.net
@@ -97571,9 +97594,11 @@ domain:xn--vhq899b1shv32ayohznc.xn--3ds443g
 domain:xn--vhqd346fv3m7ggdt2byua.xn--3ds443g
 domain:xn--vhqqbz2p62hm92e04p.com
 domain:xn--vhqu1kbz3bnbi.com
+domain:xn--vhquv
 domain:xn--viq463a.com
 domain:xn--vnuqa4644aq5c0si.xn--3ds443g
 domain:xn--vq3a5gj6c9i.com
+domain:xn--vuq861b
 domain:xn--vusu0mbusw10a.xn--czr694b
 domain:xn--w9q313dfn4a.com
 domain:xn--w9q84az17hvpi.xn--ses554g
@@ -97584,6 +97609,7 @@ domain:xn--wlq49r6tr7zal0u.com
 domain:xn--wxtr44c.live
 domain:xn--xcrv5deweeznlnez29a.xn--3ds443g
 domain:xn--xcry9n251cvcar5xj6r.com
+domain:xn--xhq521b
 domain:xn--xhq60k09cr85at2f494d.com
 domain:xn--xhq60kzbz07dem6azlu.com
 domain:xn--xhq95newgtxk9sk8k6a9r4ba.xn--3ds443g
@@ -97602,6 +97628,7 @@ domain:xn--ykr169cm1pskt.com
 domain:xn--z3vq3r3u4a.xn--czr694b
 domain:xn--z4q559dueav8q.com
 domain:xn--z63a11k.com
+domain:xn--zfr164b
 domain:xn--zfru1ggxt.fun
 domain:xn--zwtr2f7xebqvx24ax9a.xn--3ds443g
 domain:xn0.cc
@@ -101563,7 +101590,6 @@ domain:youchuhuodong.com
 domain:youcloud.com
 domain:youdajx.com
 domain:youdao.com
-domain:youdaoads.com
 domain:youdaocaifu.com
 domain:youdaochem.com
 domain:youdas.com
@@ -102676,6 +102702,7 @@ domain:yumingyouhui.com
 domain:yummxx.com
 domain:yummy.tech
 domain:yumstone.com
+domain:yun
 domain:yun-ac.com
 domain:yun-dns.com
 domain:yun-gu.com
@@ -103689,7 +103716,6 @@ domain:z-henergy.com
 domain:z-inn.com
 domain:z-tek.com
 domain:z.ai
-domain:z.com
 domain:z0.cc
 domain:z01.com
 domain:z0ukun.com
@@ -108376,6 +108402,6 @@ domain:zzzyy.com
 domain:zzzyyy.com
 domain:zzzzaaaa.com
 domain:zzzzzz.me
-regexp:.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
-regexp:.+\.awsdns-cn-[0-9][a-e0-9]\.cn$
-regexp:^.+-mihayo\.akamaized\.net$
+regexp:.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$:@cn
+regexp:.+\.awsdns-cn-[0-9][a-e0-9]\.cn$:@cn
+regexp:^.+-mihayo\.akamaized\.net$:@cn
