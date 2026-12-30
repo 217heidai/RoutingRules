@@ -12592,6 +12592,7 @@ domain:instgram.com
 domain:institut-tibetain.org
 domain:instituteofwar.org
 domain:insuyo.xyz
+domain:int-azure-api.net
 domain:intagram.com
 domain:intagrm.com
 domain:intc.com
@@ -16460,6 +16461,7 @@ domain:namethatporn.com
 domain:namethatpornad.com
 domain:namu.wiki
 domain:nan-net.com
+domain:nano.org
 domain:nanopool.org
 domain:nantobank.co.jp
 domain:nanyang.com
@@ -19754,6 +19756,7 @@ domain:regex101.com
 domain:regiongold.com
 domain:registerhulu.com
 domain:registeridm.com
+domain:regprivate.ru
 domain:blog.reimu.net
 domain:reiporno.com
 domain:relateiq.com
@@ -21656,6 +21659,7 @@ domain:starlink.com
 domain:starott.com
 domain:starp2p.com
 domain:starplus.com
+domain:starrails.com
 domain:starship-ent.com
 domain:starsze.icu
 domain:start.com
@@ -23552,6 +23556,7 @@ domain:ustream.tv
 domain:usvimosquito.com
 domain:usvimosquitoproject.com
 domain:utdstc.com
+domain:utopia.cool
 domain:utopianpal.com
 domain:uug22.com
 domain:uug23.com
@@ -24262,6 +24267,7 @@ domain:vmwsalesrewards.com
 domain:vmwservices.com
 domain:vmwxw.com
 domain:vnanchoi.ca
+domain:vneshtbank.ru
 domain:vnet.link
 domain:vnware.net
 domain:voa.gov
@@ -25023,6 +25029,7 @@ domain:willyporn.com
 domain:wilsoncenter.org
 domain:wimpmusic.com
 domain:windows-int.net
+domain:windows-ppe.net
 domain:windows.com
 domain:windows.net
 domain:windows.nl
@@ -26884,3 +26891,4 @@ regexp:^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
 regexp:^epicgames-download\d\.akamaized\.net$
 regexp:^ewcdn[0-9]+\.nowe\.com$
 regexp:^hses[1-7]?\.akamaized\.net$
+regexp:^productionresultssa\d+\.blob\.core\.windows\.net$
